@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-03-28T15:12:38 ICT" name="Default suite" finished-at="2025-03-28T15:14:29 ICT" duration-ms="110324">
+    <groups>
+    </groups>
+    <test started-at="2025-03-28T15:12:38 ICT" name="Default test" finished-at="2025-03-28T15:14:29 ICT" duration-ms="110324">
+      <class name="test_xoagiohang.TC_XGH_V2">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test_xoagiohang.TC_XGH_V2@6f36c2f0]" started-at="2025-03-28T15:12:38 ICT" name="setup" finished-at="2025-03-28T15:12:41 ICT" duration-ms="2310" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="TC_XGH_01()[pri:0, instance:test_xoagiohang.TC_XGH_V2@6f36c2f0]" started-at="2025-03-28T15:12:41 ICT" name="TC_XGH_01" finished-at="2025-03-28T15:13:37 ICT" duration-ms="56062" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_XGH_01 -->
+        <test-method signature="TC_XGH_02()[pri:0, instance:test_xoagiohang.TC_XGH_V2@6f36c2f0]" started-at="2025-03-28T15:13:37 ICT" name="TC_XGH_02" finished-at="2025-03-28T15:14:05 ICT" duration-ms="27784" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_XGH_02 -->
+        <test-method signature="TC_XGH_03()[pri:0, instance:test_xoagiohang.TC_XGH_V2@6f36c2f0]" started-at="2025-03-28T15:14:05 ICT" name="TC_XGH_03" finished-at="2025-03-28T15:14:28 ICT" duration-ms="23295" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_XGH_03 -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test_xoagiohang.TC_XGH_V2@6f36c2f0]" started-at="2025-03-28T15:14:28 ICT" name="tearDown" finished-at="2025-03-28T15:14:29 ICT" duration-ms="816" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test_xoagiohang.TC_XGH_V2 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
